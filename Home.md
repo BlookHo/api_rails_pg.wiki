@@ -3,5 +3,5 @@ See our doc's for different items of a project
 
 [From WiKi Local setup guidelines for this project](docs/Development-Process.md)
 
-[Local setup guidelines for this project](api_rails_pg/blob/master/docs/Development-Process.md)
+[Local setup guidelines for this project](api_rails_pg/tree/master/docs/Development-Process.md)
 
